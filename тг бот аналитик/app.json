@@ -1,0 +1,73 @@
+{
+  "name": "Telegram Analytics Bot",
+  "description": "Telegram bot for channel analytics",
+  "repository": "https://github.com/your-username/telegram-analytics-bot",
+  "logo": "https://telegram.org/img/t_logo.png",
+  "keywords": ["telegram", "bot", "analytics", "python"],
+  "stack": "container",
+  "formation": {
+    "web": {
+      "quantity": 1,
+      "size": "free"
+    }
+  },
+  "addons": [],
+  "env": {
+    "BOT_TOKEN": {
+      "description": "Telegram bot token from @BotFather",
+      "required": true
+    },
+    "API_ID": {
+      "description": "Telegram API ID for Telethon",
+      "required": false
+    },
+    "API_HASH": {
+      "description": "Telegram API Hash for Telethon",
+      "required": false
+    },
+    "ADMIN_IDS": {
+      "description": "Comma-separated list of admin user IDs",
+      "required": true
+    },
+    "ADMIN_CONTACT_USERNAME": {
+      "description": "Admin contact username (without @)",
+      "required": false
+    },
+    "TIMEZONE": {
+      "description": "Timezone for admin UI (e.g., Europe/Moscow)",
+      "value": "Europe/Moscow"
+    },
+    "USE_TELETHON": {
+      "description": "Enable Telethon for real data parsing",
+      "value": "false"
+    },
+    "PAYMENT_MODE": {
+      "description": "Payment mode: yookassa or links",
+      "value": "yookassa"
+    },
+    "YUKASSA_SHOP_ID": {
+      "description": "YooKassa Shop ID",
+      "required": false
+    },
+    "YUKASSA_SECRET_KEY": {
+      "description": "YooKassa Secret Key",
+      "required": false
+    },
+    "PAYMENT_LINK_SINGLE": {
+      "description": "Payment link for single report",
+      "required": false
+    },
+    "PAYMENT_LINK_PACK5": {
+      "description": "Payment link for 5 reports pack",
+      "required": false
+    },
+    "PAYMENT_LINK_PACK10": {
+      "description": "Payment link for 10 reports pack",
+      "required": false
+    },
+    "PUBLIC_BASE_URL": {
+      "description": "Public base URL for the bot",
+      "value": "https://t.me/"
+    }
+  }
+}
